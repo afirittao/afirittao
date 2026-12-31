@@ -1,14 +1,14 @@
-# Unique Commit for afirittao
+<!-- profile:generated -->
+# Hi, I'm afirittao
 
-Random data: xxxxxxxxxx
-Date: 2026-08-15
+Building small tools and services with afirittao.
 
-<!-- docs:configuration:572a6436 -->
-## Configuration
+### Currently working on
 
-Runtime settings are read from configuration files and environment variables.
+- auto created at 2026-05-15T08:40:04+08:00
 
-- Do not commit secrets, tokens or private keys.
-- Log the effective configuration at startup without printing secrets.
-- Use different configuration per environment.
-<!-- /docs:configuration:572a6436 -->
+<img src="https://github-readme-stats.vercel.app/api?username=afirittao&show_icons=true&hide_title=true&theme=nord_dark" height="150" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=afirittao&theme=nord_dark&no-frame=true&row=1&column=4" />
+
+![Profile views](https://komarev.com/ghpvc/?username=afirittao&color=CC342D)
